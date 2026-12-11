@@ -1,0 +1,28 @@
+Validation Check,Exception Count,Status
+Duplicate Encounter IDs,0,PASS
+Duplicate Patient IDs,0,PASS
+Duplicate Physician IDs,0,PASS
+Duplicate Supervisor IDs,0,PASS
+Duplicate ED Visit Rows,0,PASS
+Invalid Acuity Levels,0,PASS
+Invalid ED Locations,0,PASS
+Invalid Dispositions,0,PASS
+Unmatched Patient IDs,0,PASS
+Unmatched Physician IDs,0,PASS
+Unmatched Supervisor IDs,0,PASS
+Physician Location Mismatches,0,PASS
+Supervisor Location Mismatches,0,PASS
+Negative Boarding Minutes,0,PASS
+Non-Admitted Visits with Boarding,0,PASS
+Admitted Visits without Boarding,0,PASS
+Missing/Invalid Timestamps,0,PASS
+Visits Outside Reporting Period,0,PASS
+Invalid Timestamp Sequences,0,PASS
+Missing/Invalid Patient DOB,0,PASS
+DOB After Arrival,0,PASS
+Invalid Age at Arrival,0,PASS
+Invalid Age Groups,0,PASS
+Invalid Durations,0,PASS
+Duration Reconciliation Mismatches,0,PASS
+Invalid Arrival Fields,0,PASS
+Bottleneck Flag Mismatches,0,PASS

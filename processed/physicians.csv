@@ -1,0 +1,13 @@
+Physician ID,Physician Name,Specialty,Primary ED Location,Supervisor ID
+PHY01,Dr. Maya Chen,Emergency Medicine,North,SUP01
+PHY02,Dr. Elena Ruiz,Emergency Medicine,North,SUP01
+PHY03,Dr. Noah Brooks,Emergency Medicine,North,SUP01
+PHY04,Dr. Priya Shah,Emergency Medicine,West,SUP02
+PHY05,Dr. Daniel Kim,Emergency Medicine,West,SUP02
+PHY06,Dr. Alexis Reed,Emergency Medicine,West,SUP02
+PHY07,Dr. Imani Carter,Emergency Medicine,East,SUP03
+PHY08,Dr. Owen Patel,Emergency Medicine,East,SUP03
+PHY09,Dr. Sofia Martinez,Emergency Medicine,East,SUP03
+PHY10,Dr. Leah Morgan,Emergency Medicine,South,SUP04
+PHY11,Dr. Arun Singh,Emergency Medicine,South,SUP04
+PHY12,Dr. Grace Bell,Emergency Medicine,South,SUP04
